@@ -1,0 +1,6 @@
+language_list = ("python", "java", "c++", "javascript", "Ruby", "c#", "PHP", "swift", "Go", "Kotlin")
+print(language_list)
+language_tuple = ("python", "java", "c++", "javascript", "Ruby", "c#", "PHP", "swift", "Go", "Kotlin")
+print(language_tuple)
+print(language_list[:5])
+print(language_tuple[5:])
